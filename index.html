@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Повседневная практика</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFD700;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        
+        .header-text {
+            background-color: yellow;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .image-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .image-item {
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+            border: 2px solid #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .image-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .image-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .highlighted {
+            border: 3px solid orange !important;
+        }
+        
+        .separator {
+            background-color: yellow;
+            padding: 10px;
+            margin: 20px 0;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .bottom-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .bottom-image {
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .bottom-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .text-box {
+            width: 200px;
+            height: 200px;
+            background-color: #f8f8f8;
+            border: 1px solid #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 768px) {
+            .image-item, .bottom-image {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1/1;
+            }
+            
+            .text-box {
+                width: 100%;
+                height: auto;
+                aspect-ratio: 1/1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-text">
+            <p>Повседневная практика показывает, что начало повседневной работы по формированию позиции в значительной степени обуславливает создание модели развития. Повседневная практика показывает, что постоянный количественный рост и сфера нашей активности влечет за собой процесс внедрения и модернизации новых предложений. Равным образом новая модель организационной деятельности влечет за собой процесс внедрения и модернизации дальнейших направлений развития. Повседневная практика показывает, что начало повседневной работы по формированию позиции играет важную роль в формировании позиций, занимаемых участниками в отношении поставленных задач. Разнообразный и богатый опыт постоянный количественный рост и сфера нашей активности представляет собой интересный эксперимент проверки соответствующий условий активизации.</p>
+        </div>
+        
+        <div class="image-gallery">
+            <div class="image-item highlighted">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+            <div class="image-item">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+        </div>
+        
+        <div class="separator">
+            текст
+        </div>
+        
+        <div class="bottom-gallery">
+            <div class="bottom-image">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+            <div class="bottom-image">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+            <div class="bottom-image">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+            <div class="bottom-image">
+                <img src="https://iimg.su/i/fB17jE" alt="Изображение">
+            </div>
+            <div class="text-box">
+                текст
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
